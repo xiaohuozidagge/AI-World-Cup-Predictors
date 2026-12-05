@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competitionSlug": "premier-league",
   "season": "2026-27",
-  "evaluatedAt": "2026-12-04T01:32:03Z",
+  "evaluatedAt": "2026-12-05T20:26:51Z",
   "predictionDataCutoff": "2026-09-18T00:20:33Z",
-  "resultDataCutoff": "2026-12-04T01:32:03Z",
+  "resultDataCutoff": "2026-12-05T20:26:51Z",
   "fixtureStatus": {
     "total": 380,
-    "finished": 130,
-    "notStarted": 250,
-    "other": 0
+    "finished": 136,
+    "notStarted": 243,
+    "other": 1
   },
   "categories": {
     "originalBacktest": {
@@ -78,28 +78,28 @@
       "publishedCount": 0,
       "officialEvaluatedCount": 0,
       "officialAccuracy": null,
-      "settledCount": 80,
+      "settledCount": 86,
       "settledMetrics": {
-        "sampleCount": 80,
-        "oneX2Accuracy": 0.4875,
-        "exactScoreAccuracy": 0.125,
-        "brierScore": 0.629467987512528,
-        "logLoss": 1.0430193268528132,
+        "sampleCount": 86,
+        "oneX2Accuracy": 0.4883720930232558,
+        "exactScoreAccuracy": 0.12790697674418605,
+        "brierScore": 0.6274471200908173,
+        "logLoss": 1.0404184517291146,
         "predictedDistribution": {
-          "H": 58,
+          "H": 63,
           "D": 0,
-          "A": 22
+          "A": 23
         },
         "actualDistribution": {
-          "H": 38,
-          "D": 21,
-          "A": 21
+          "H": 41,
+          "D": 23,
+          "A": 22
         },
         "confusionMatrix": {
           "H": {
-            "H": 30,
-            "D": 16,
-            "A": 12
+            "H": 33,
+            "D": 17,
+            "A": 13
           },
           "D": {
             "H": 0,
@@ -108,14 +108,14 @@
           },
           "A": {
             "H": 8,
-            "D": 5,
+            "D": 6,
             "A": 9
           }
         },
         "confidenceLevels": {
           "low": {
-            "count": 72,
-            "oneX2Accuracy": 0.4722222222222222
+            "count": 78,
+            "oneX2Accuracy": 0.47435897435897434
           },
           "medium": {
             "count": 8,
