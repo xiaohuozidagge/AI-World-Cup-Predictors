@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "provider": "football-data.org",
-  "exportedAt": "2026-12-13T21:29:24.981Z",
-  "sourceLastUpdatedAt": "2026-12-13T21:00:27Z",
+  "exportedAt": "2026-12-16T08:31:13.254Z",
+  "sourceLastUpdatedAt": "2026-12-15T01:32:02Z",
   "counts": {
     "competitions": 1,
     "teams": 20,
     "fixtures": 380,
-    "finishedFixtures": 149,
-    "scheduledFixtures": 231
+    "finishedFixtures": 150,
+    "scheduledFixtures": 230
   },
   "competitions": [
     {
@@ -16,8 +16,8 @@
       "season": 2026,
       "teams": 20,
       "fixtures": 380,
-      "finishedFixtures": 149,
-      "upcomingFixtures": 231
+      "finishedFixtures": 150,
+      "upcomingFixtures": 230
     }
   ]
 }
