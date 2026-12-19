@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competitionSlug": "premier-league",
   "season": "2026-27",
-  "evaluatedAt": "2026-12-19T17:00:04Z",
+  "evaluatedAt": "2026-12-19T19:29:56Z",
   "predictionDataCutoff": "2026-09-18T00:20:33Z",
-  "resultDataCutoff": "2026-12-19T17:00:04Z",
+  "resultDataCutoff": "2026-12-19T19:29:56Z",
   "fixtureStatus": {
     "total": 380,
-    "finished": 152,
-    "notStarted": 226,
-    "other": 2
+    "finished": 155,
+    "notStarted": 225,
+    "other": 0
   },
   "categories": {
     "originalBacktest": {
@@ -78,26 +78,26 @@
       "publishedCount": 0,
       "officialEvaluatedCount": 0,
       "officialAccuracy": null,
-      "settledCount": 102,
+      "settledCount": 105,
       "settledMetrics": {
-        "sampleCount": 102,
-        "oneX2Accuracy": 0.46078431372549017,
-        "exactScoreAccuracy": 0.11764705882352941,
-        "brierScore": 0.6476392941289787,
-        "logLoss": 1.0663173614775836,
+        "sampleCount": 105,
+        "oneX2Accuracy": 0.47619047619047616,
+        "exactScoreAccuracy": 0.11428571428571428,
+        "brierScore": 0.6345473194580531,
+        "logLoss": 1.0482851386444416,
         "predictedDistribution": {
-          "H": 73,
+          "H": 76,
           "D": 0,
           "A": 29
         },
         "actualDistribution": {
-          "H": 45,
+          "H": 48,
           "D": 30,
           "A": 27
         },
         "confusionMatrix": {
           "H": {
-            "H": 36,
+            "H": 39,
             "D": 21,
             "A": 16
           },
@@ -114,12 +114,12 @@
         },
         "confidenceLevels": {
           "low": {
-            "count": 91,
-            "oneX2Accuracy": 0.45054945054945056
+            "count": 93,
+            "oneX2Accuracy": 0.46236559139784944
           },
           "medium": {
-            "count": 11,
-            "oneX2Accuracy": 0.5454545454545454
+            "count": 12,
+            "oneX2Accuracy": 0.5833333333333334
           },
           "high": {
             "count": 0,
