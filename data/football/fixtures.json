@@ -6220,7 +6220,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "289df2d8-edae-4b48-b4cd-d522a6a5ac7b",
     "away_team_id": "1a216758-851c-45b5-b187-4b953887c1e5",
-    "kickoff_at": "2027-02-06T15:00:00+00:00",
+    "kickoff_at": "2027-02-07T16:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6232,9 +6232,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "b42507f4-0fa6-4d64-b3d3-d24e3a135005",
@@ -6328,7 +6328,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "bca445d8-7546-4966-8512-da74b7ff0e10",
     "away_team_id": "09f4f0e5-58cb-4bed-8b1b-1d27b3ada957",
-    "kickoff_at": "2027-02-06T15:00:00+00:00",
+    "kickoff_at": "2027-02-06T12:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6340,9 +6340,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "c3be51cc-6a93-4db3-b052-9ca9616e62bf",
@@ -6355,7 +6355,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "0cb1a504-9b8a-47f2-b77b-f6f7aa24b7fc",
     "away_team_id": "840c7472-3e3e-4235-9a48-43ee1c5d7edf",
-    "kickoff_at": "2027-02-06T15:00:00+00:00",
+    "kickoff_at": "2027-02-07T14:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6367,9 +6367,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "6bafc878-f16e-49dd-b451-e0389634363b",
@@ -6382,7 +6382,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "719a22d5-2ff9-40f1-b9f2-b710b17beb5c",
     "away_team_id": "1e765b1f-da72-41c9-9cfa-f19c053a2312",
-    "kickoff_at": "2027-02-06T15:00:00+00:00",
+    "kickoff_at": "2027-02-07T14:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6394,9 +6394,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "bdb76007-f119-423c-878a-9e4f7d4b2d96",
@@ -6409,7 +6409,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "0b2f457c-ce5c-4e70-a517-945b2dcc1605",
     "away_team_id": "dfe5ad6e-5991-447c-aa9a-29330854f3b8",
-    "kickoff_at": "2027-02-06T15:00:00+00:00",
+    "kickoff_at": "2027-02-05T20:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6421,9 +6421,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "f39d1001-669a-4b50-a81d-96156deb84db",
@@ -6436,7 +6436,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "32b47b3e-e5d3-4cff-844f-ef6e92349c88",
     "away_team_id": "2af9cbcf-b341-41a1-9172-90d9e5082b91",
-    "kickoff_at": "2027-02-06T15:00:00+00:00",
+    "kickoff_at": "2027-02-06T17:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6448,9 +6448,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "cd258db8-5b33-4678-8675-e0eb61495ff7",
@@ -6490,7 +6490,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "0cb1a504-9b8a-47f2-b77b-f6f7aa24b7fc",
     "away_team_id": "0b2f457c-ce5c-4e70-a517-945b2dcc1605",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-10T19:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6502,9 +6502,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "60b6cb11-5589-4c37-ac13-564d7fde18e3",
@@ -6517,7 +6517,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "df464116-583b-4bc0-9ad6-0b6672a490f2",
     "away_team_id": "1a216758-851c-45b5-b187-4b953887c1e5",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-10T19:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6529,9 +6529,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "4816922e-229e-43fa-8446-61116eea8296",
@@ -6544,7 +6544,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "167ec3ec-36c0-4c2b-9cc0-6e25fe80fa9c",
     "away_team_id": "2f596d8c-ac11-4fef-a4f6-942c28511c9e",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-09T19:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6556,9 +6556,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "2dd64371-e68f-469f-9912-2f4506f9bafc",
@@ -6571,7 +6571,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "79f146d3-e905-47c5-9587-f5a60e7f0197",
     "away_team_id": "dfe5ad6e-5991-447c-aa9a-29330854f3b8",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-09T19:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6583,9 +6583,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "33d493e7-2885-4fe5-a15c-a3d0b851bc65",
@@ -6598,7 +6598,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "61247e10-c3cb-47d9-8c64-d2833ae696ff",
     "away_team_id": "3db06e82-53cc-437c-8175-91673d7d7ff9",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-09T19:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6610,9 +6610,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "0b9f705f-2f53-4dd4-b692-22feced2038c",
@@ -6625,7 +6625,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "840c7472-3e3e-4235-9a48-43ee1c5d7edf",
     "away_team_id": "2af9cbcf-b341-41a1-9172-90d9e5082b91",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-10T19:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6637,9 +6637,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "b19d83e7-9e69-4295-b572-0372b8621ddd",
@@ -6652,7 +6652,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "719a22d5-2ff9-40f1-b9f2-b710b17beb5c",
     "away_team_id": "bef1500a-ccea-409d-9107-5c8eb2654490",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-10T19:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6664,9 +6664,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "b42a6097-d565-40a2-8001-b6c861ddbf02",
@@ -6679,7 +6679,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "09f4f0e5-58cb-4bed-8b1b-1d27b3ada957",
     "away_team_id": "1e765b1f-da72-41c9-9cfa-f19c053a2312",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-10T20:15:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6691,9 +6691,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "84310895-7534-4add-9fda-98262deba3b1",
@@ -6706,7 +6706,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "32b47b3e-e5d3-4cff-844f-ef6e92349c88",
     "away_team_id": "b615ad9c-7cc4-4952-b9ff-fdf632809c7f",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-09T20:15:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6718,9 +6718,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "825cd5cb-8ee0-4833-870d-7b0bdacedbc5",
@@ -6733,7 +6733,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "bca445d8-7546-4966-8512-da74b7ff0e10",
     "away_team_id": "289df2d8-edae-4b48-b4cd-d522a6a5ac7b",
-    "kickoff_at": "2027-02-10T20:00:00+00:00",
+    "kickoff_at": "2027-02-11T20:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6745,9 +6745,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "a6735b32-e31a-440f-8021-f6ffe02ce5b9",
@@ -6760,7 +6760,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "1e765b1f-da72-41c9-9cfa-f19c053a2312",
     "away_team_id": "840c7472-3e3e-4235-9a48-43ee1c5d7edf",
-    "kickoff_at": "2027-02-20T15:00:00+00:00",
+    "kickoff_at": "2027-02-20T17:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6772,9 +6772,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "a2f62718-78e3-4e77-a0e8-1a252c15d497",
@@ -6868,7 +6868,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "1a216758-851c-45b5-b187-4b953887c1e5",
     "away_team_id": "167ec3ec-36c0-4c2b-9cc0-6e25fe80fa9c",
-    "kickoff_at": "2027-02-20T15:00:00+00:00",
+    "kickoff_at": "2027-02-21T14:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6880,9 +6880,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "de6d60ee-013e-4ee9-b340-0000f547b070",
@@ -6895,7 +6895,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "289df2d8-edae-4b48-b4cd-d522a6a5ac7b",
     "away_team_id": "719a22d5-2ff9-40f1-b9f2-b710b17beb5c",
-    "kickoff_at": "2027-02-20T15:00:00+00:00",
+    "kickoff_at": "2027-02-20T12:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6907,9 +6907,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "0fdc93ad-ec7b-4863-9293-7f3f0df6582f",
@@ -6922,7 +6922,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "bef1500a-ccea-409d-9107-5c8eb2654490",
     "away_team_id": "32b47b3e-e5d3-4cff-844f-ef6e92349c88",
-    "kickoff_at": "2027-02-20T15:00:00+00:00",
+    "kickoff_at": "2027-02-21T16:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6934,9 +6934,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "aa2f3d00-92ea-4c83-b340-18057766cbf3",
@@ -6949,7 +6949,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "b615ad9c-7cc4-4952-b9ff-fdf632809c7f",
     "away_team_id": "09f4f0e5-58cb-4bed-8b1b-1d27b3ada957",
-    "kickoff_at": "2027-02-20T15:00:00+00:00",
+    "kickoff_at": "2027-02-22T20:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -6961,9 +6961,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "3a184325-2681-4c2c-8b17-6ee25a5e7996",
@@ -7057,7 +7057,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "32b47b3e-e5d3-4cff-844f-ef6e92349c88",
     "away_team_id": "289df2d8-edae-4b48-b4cd-d522a6a5ac7b",
-    "kickoff_at": "2027-02-27T15:00:00+00:00",
+    "kickoff_at": "2027-02-28T16:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -7069,9 +7069,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:14Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "071937c7-aa2f-4a07-be35-a4484c7699f9",
@@ -7165,7 +7165,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "719a22d5-2ff9-40f1-b9f2-b710b17beb5c",
     "away_team_id": "0b2f457c-ce5c-4e70-a517-945b2dcc1605",
-    "kickoff_at": "2027-02-27T15:00:00+00:00",
+    "kickoff_at": "2027-02-26T20:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -7177,9 +7177,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "69731653-a892-400a-ab25-0fe2a1080422",
@@ -7192,7 +7192,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "79f146d3-e905-47c5-9587-f5a60e7f0197",
     "away_team_id": "2af9cbcf-b341-41a1-9172-90d9e5082b91",
-    "kickoff_at": "2027-02-27T15:00:00+00:00",
+    "kickoff_at": "2027-02-28T14:00:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -7204,9 +7204,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:14Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "145dd708-b2a8-4566-85c0-418eb738182e",
@@ -7219,7 +7219,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "09f4f0e5-58cb-4bed-8b1b-1d27b3ada957",
     "away_team_id": "1a216758-851c-45b5-b187-4b953887c1e5",
-    "kickoff_at": "2027-02-27T15:00:00+00:00",
+    "kickoff_at": "2027-02-27T17:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -7231,9 +7231,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:14Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "7e58f134-ba09-419c-a478-0da3bcb0bb62",
@@ -7273,7 +7273,7 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "167ec3ec-36c0-4c2b-9cc0-6e25fe80fa9c",
     "away_team_id": "1e765b1f-da72-41c9-9cfa-f19c053a2312",
-    "kickoff_at": "2027-02-27T15:00:00+00:00",
+    "kickoff_at": "2027-02-27T12:30:00Z",
     "venue_name": null,
     "venue_city": null,
     "status": "TIMED",
@@ -7285,9 +7285,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-23T14:25:13Z",
     "created_at": "2026-09-18T16:01:46.288192+00:00",
-    "updated_at": "2026-09-18T16:01:46.288192+00:00"
+    "updated_at": "2026-12-23T22:54:28.865Z"
   },
   {
     "id": "5e4cb3e4-cbda-431d-a593-66232c64dda1",
