@@ -4330,10 +4330,10 @@
     "stage": "REGULAR_SEASON",
     "home_team_id": "79f146d3-e905-47c5-9587-f5a60e7f0197",
     "away_team_id": "0b2f457c-ce5c-4e70-a517-945b2dcc1605",
-    "kickoff_at": "2026-12-26T12:30:00+00:00",
+    "kickoff_at": "2026-12-26T12:30:00Z",
     "venue_name": null,
     "venue_city": null,
-    "status": "TIMED",
+    "status": "LIVE",
     "elapsed_minutes": null,
     "home_score": null,
     "away_score": null,
@@ -4342,9 +4342,9 @@
     "fulltime_home_score": null,
     "fulltime_away_score": null,
     "winner_team_id": null,
-    "source_updated_at": "2026-09-18T00:20:33+00:00",
+    "source_updated_at": "2026-12-26T12:57:56Z",
     "created_at": "2026-09-18T16:01:45.508832+00:00",
-    "updated_at": "2026-09-18T16:01:45.508832+00:00"
+    "updated_at": "2026-12-26T12:58:28.956Z"
   },
   {
     "id": "59c44a12-3e6e-4468-99d2-4f3dfd17b524",
