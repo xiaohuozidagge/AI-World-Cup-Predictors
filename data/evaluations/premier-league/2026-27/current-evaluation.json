@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "competitionSlug": "premier-league",
   "season": "2026-27",
-  "evaluatedAt": "2026-12-26T12:57:56Z",
+  "evaluatedAt": "2026-12-26T21:45:56Z",
   "predictionDataCutoff": "2026-09-18T00:20:33Z",
-  "resultDataCutoff": "2026-12-26T12:57:56Z",
+  "resultDataCutoff": "2026-12-26T21:45:56Z",
   "fixtureStatus": {
     "total": 380,
-    "finished": 160,
-    "notStarted": 219,
+    "finished": 166,
+    "notStarted": 213,
     "other": 1
   },
   "categories": {
@@ -78,28 +78,28 @@
       "publishedCount": 0,
       "officialEvaluatedCount": 0,
       "officialAccuracy": null,
-      "settledCount": 110,
+      "settledCount": 116,
       "settledMetrics": {
-        "sampleCount": 110,
-        "oneX2Accuracy": 0.4818181818181818,
-        "exactScoreAccuracy": 0.10909090909090909,
-        "brierScore": 0.6292687008577836,
-        "logLoss": 1.040979044545781,
+        "sampleCount": 116,
+        "oneX2Accuracy": 0.47413793103448276,
+        "exactScoreAccuracy": 0.11206896551724138,
+        "brierScore": 0.6345268386401444,
+        "logLoss": 1.0486761853010793,
         "predictedDistribution": {
-          "H": 81,
+          "H": 84,
           "D": 0,
-          "A": 29
+          "A": 32
         },
         "actualDistribution": {
-          "H": 51,
-          "D": 31,
-          "A": 28
+          "H": 53,
+          "D": 33,
+          "A": 30
         },
         "confusionMatrix": {
           "H": {
-            "H": 42,
-            "D": 22,
-            "A": 17
+            "H": 43,
+            "D": 23,
+            "A": 18
           },
           "D": {
             "H": 0,
@@ -107,15 +107,15 @@
             "A": 0
           },
           "A": {
-            "H": 9,
-            "D": 9,
-            "A": 11
+            "H": 10,
+            "D": 10,
+            "A": 12
           }
         },
         "confidenceLevels": {
           "low": {
-            "count": 97,
-            "oneX2Accuracy": 0.4639175257731959
+            "count": 103,
+            "oneX2Accuracy": 0.4563106796116505
           },
           "medium": {
             "count": 13,
