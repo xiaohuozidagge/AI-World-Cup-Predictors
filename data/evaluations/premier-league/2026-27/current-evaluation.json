@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competitionSlug": "premier-league",
   "season": "2026-27",
-  "evaluatedAt": "2026-12-26T21:45:56Z",
+  "evaluatedAt": "2026-12-27T01:32:01Z",
   "predictionDataCutoff": "2026-09-18T00:20:33Z",
-  "resultDataCutoff": "2026-12-26T21:45:56Z",
+  "resultDataCutoff": "2026-12-27T01:32:01Z",
   "fixtureStatus": {
     "total": 380,
-    "finished": 166,
+    "finished": 167,
     "notStarted": 213,
-    "other": 1
+    "other": 0
   },
   "categories": {
     "originalBacktest": {
@@ -78,22 +78,22 @@
       "publishedCount": 0,
       "officialEvaluatedCount": 0,
       "officialAccuracy": null,
-      "settledCount": 116,
+      "settledCount": 117,
       "settledMetrics": {
-        "sampleCount": 116,
-        "oneX2Accuracy": 0.47413793103448276,
-        "exactScoreAccuracy": 0.11206896551724138,
-        "brierScore": 0.6345268386401444,
-        "logLoss": 1.0486761853010793,
+        "sampleCount": 117,
+        "oneX2Accuracy": 0.47863247863247865,
+        "exactScoreAccuracy": 0.11965811965811966,
+        "brierScore": 0.631255409659876,
+        "logLoss": 1.044218340950936,
         "predictedDistribution": {
           "H": 84,
           "D": 0,
-          "A": 32
+          "A": 33
         },
         "actualDistribution": {
           "H": 53,
           "D": 33,
-          "A": 30
+          "A": 31
         },
         "confusionMatrix": {
           "H": {
@@ -109,13 +109,13 @@
           "A": {
             "H": 10,
             "D": 10,
-            "A": 12
+            "A": 13
           }
         },
         "confidenceLevels": {
           "low": {
-            "count": 103,
-            "oneX2Accuracy": 0.4563106796116505
+            "count": 104,
+            "oneX2Accuracy": 0.46153846153846156
           },
           "medium": {
             "count": 13,
