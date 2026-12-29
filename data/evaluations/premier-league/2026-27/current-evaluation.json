@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competitionSlug": "premier-league",
   "season": "2026-27",
-  "evaluatedAt": "2026-12-27T20:57:56Z",
+  "evaluatedAt": "2026-12-29T19:56:00Z",
   "predictionDataCutoff": "2026-09-18T00:20:33Z",
-  "resultDataCutoff": "2026-12-27T20:57:56Z",
+  "resultDataCutoff": "2026-12-29T19:56:00Z",
   "fixtureStatus": {
     "total": 380,
     "finished": 170,
-    "notStarted": 210,
-    "other": 0
+    "notStarted": 208,
+    "other": 2
   },
   "categories": {
     "originalBacktest": {
