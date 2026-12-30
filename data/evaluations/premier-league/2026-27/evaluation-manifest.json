@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "competitionSlug": "premier-league",
   "season": "2026-27",
-  "evaluatedAt": "2026-12-30T01:32:01Z",
-  "sourceCommit": "214797925ea3b59df27aea4e7e5d822871c1cfb9",
+  "evaluatedAt": "2026-12-30T23:25:12Z",
+  "sourceCommit": "815832ff359231c569f8ad44e4641d7465b201b9",
   "inputHashes": {
     "predictions": "c6f3c78678480e4760a379d9a9980a7b849b5b80b7dd95e3bf6f09f0933d1ba8",
     "sealedPredictions": "7d6cbfdcfc2ba4c45cec2b36d211a22e8a951b921bc200e3e7aa28d8896bf26d",
     "eligibilityOverrides": "726da05288ae0fe76f1369f568d4546dc02c84ec4ce2113745bf7e7def59345a",
     "effectiveCatalog": "a4551fa4e645f5ced4387a4ad2831bab4ec84f6cbdb48f4f8d760d32bdf05477",
-    "fixtures": "7f843db1fab533919b0fda60382618bb71c51544ae4252b8a071491332f059ca"
+    "fixtures": "d1abab14a2ba434e8f0cf18df6a11b4c2d5f1ce53ffba363993ef1fbc50f46bf"
   },
   "result": {
     "publishedPredictionCount": 0,
